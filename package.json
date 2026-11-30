@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "WebSocket server for Dojo Kumite Online",
-  "main": "servidor-pvp.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node servidor-pvp.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "ws": "^8.18.0"
